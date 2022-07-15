@@ -1,3 +1,14 @@
 Welcome to the PublicPublish wiki!  
   
-## `/publish`
+## `/publish`  
+### `read`
+・Arguments  
+* author  
+* title  
+* ID  
+  
+### `search`  
+・Arguments  
+* keyword  
+* (author)  
+
